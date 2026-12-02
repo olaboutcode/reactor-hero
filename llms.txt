@@ -1,0 +1,23 @@
+# Reactor.Hero
+
+> Shared-element page transitions for MauiReactor. Hero pushes a page. HeroTransition is the flight. HeroTag is the anchor, rotation, and translation for one tag.
+
+HeroHost wraps the root once. The same tag on both pages is the pair that flies.
+
+```csharp
+new HomePage().HeroHost();
+Image("cover.jpg").Hero("cover");
+await Hero.PushAsync<DetailPage>(t =>
+    t.Hero("cover", h => h.AnchorCenter()));
+await Hero.PopAsync();
+```
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/olaboutcode/reactor-hero/main/README.md): the public API, with a call for each behavior
+- [AGENTS.md](https://raw.githubusercontent.com/olaboutcode/reactor-hero/main/AGENTS.md): the flight model and the workflow for this repo
+- [Plan](https://raw.githubusercontent.com/olaboutcode/reactor-hero/main/docs/PLAN.md): scope and publish rules
+
+## Sample
+
+- [Gallery](https://github.com/olaboutcode/reactor-hero/tree/main/samples/Sample): a MauiReactor gallery of these flights
